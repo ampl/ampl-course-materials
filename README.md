@@ -22,7 +22,7 @@ Click **Open in Colab** next to a module. The first cell installs `amplpy` and H
 ## Running locally
 
 ```bash
-pip install amplpy pandas matplotlib
+pip install amplpy pandas
 python -m amplpy.modules install highs
 ```
 
